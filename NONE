@@ -1,0 +1,54 @@
+# Vim 9.2 generó este archivo "viminfo".
+# Puede editarlo, ¡sólo si tiene cuidado!
+
+# Viminfo version
+|1,4
+
+# Valor de 'encoding' cuando se escribió este archivo
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~h
+# Historia de Línea de órdenes (de lo más nuevo a lo más antiguo):
+:wq
+|2,0,1797528773,,"wq"
+:w
+|2,0,1797528769,,"w"
+:33
+|2,0,1797528725,,"33"
+:set number on
+|2,0,1797528713,,"set number on"
+
+# Historia de Cadena de búsqueda (de lo más nuevo a lo más antiguo):
+
+# Historia de Expresión (de lo más nuevo a lo más antiguo):
+
+# Historia de Línea de entrada (de lo más nuevo a lo más antiguo):
+
+# Historia de Línea de depuración (de lo más nuevo a lo más antiguo):
+
+# Registros:
+""-	CHAR	0
+	d
+|3,1,36,0,1,0,1797528758,"d"
+
+# Marcas en el archivo:
+'0  40  4  /d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md
+|4,48,40,4,1797528773,"/d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md"
+
+# Lista de saltos (el más reciente va primero):
+-'  40  4  /d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md
+|4,39,40,4,1797528773,"/d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md"
+-'  1  0  /d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md
+|4,39,1,0,1797528681,"/d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md"
+
+# Historia de las marcas en los archivos (de la más reciente a la más antigua):
+
+> /d/MaldadFemeninaSecreta/intensa_femenina_nocturna_guion.md
+	*	1797528769	0
+	"	40	4
+	^	33	6
+	.	40	4
+	+	33	5
+	+	40	4
