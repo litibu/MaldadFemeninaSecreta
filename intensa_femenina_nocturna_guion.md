@@ -101,17 +101,3 @@ el beso entremezclado de ansiedad y pasion.
 **CÁMARA:** Zoom out lento.
 **AUDIO:** música romantica de fondo en progresion de su tensión. 
 - **EFECTOS (TRANSICIÓN):*Flash-cut* al pasado.
-
----
-
-## ACTO 2 (Pasado)
-
-**INT. DEPARTAMENTO DE BETO - SALA / COMEDOR - MADRUGADA (MESES DESPUÉS)**
-
-- **MÚSICA DE FONDO:** Silencio inicial de 3 segundos. Luego entra un piano minimalista y melancólico, notas espaciadas y frías que sostienen la tensión contenida.
-- **AUDIO (AMBIENTE):** Tic-tac constante de un reloj de pared y el zumbido tenue del refrigerador. Lejano, el paso solitario de un vehículo antes del amanecer.
-- **CÁMARA:** Primerísimo primer plano (PPP) a los ojos de BETO (38), cansados pero lúcidos, mirando un punto fijo. *Dolly out* lento que revela que está sentado en la orilla del sofá, con un libro cerrado sobre las rodillas y una maleta pequeña ya hecha junto a la puerta.
-
-Beto acaba de recordar aquella noche. En el ambiente aún flota el peso de una discusión recién interrumpida.
-
-- **CÁMARA:** Plano medio abierto (PMA) que muestra la sala austera, ordenada y de tonos claros. Al fondo, en el marco del pasillo, aparece NATI (26) en pijama desarreglada, con el maquillaje corrido de la noche anterior y los brazos cruzados en actitud defensiva que apenas oculta su desesperación.
